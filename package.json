@@ -2,10 +2,10 @@
   "name": "input-engine",
   "private": true,
   "scripts": {
-    "build": "dotenv -- turbo build",
-    "dev": "dotenv -- turbo dev",
-    "db:generate": "dotenv -- turbo db:generate",
-    "db:migrate": "dotenv -- turbo db:migrate",
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "db:generate": "turbo db:generate",
+    "db:migrate": "turbo db:migrate",
     "lint": "turbo run lint",
     "format": "prettier --write \"**/*.{ts,tsx,md}\"",
     "check-types": "turbo run check-types"
@@ -18,8 +18,5 @@
   "packageManager": "pnpm@9.0.0",
   "engines": {
     "node": ">=18"
-  },
-  "dependencies": {
-    "dotenv-cli": "^11.0.0"
   }
 }
