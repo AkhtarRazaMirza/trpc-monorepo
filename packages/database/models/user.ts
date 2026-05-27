@@ -1,3 +1,4 @@
+import { min } from "drizzle-orm";
 import {
   pgTable,
   uuid,
@@ -13,9 +14,10 @@ export const usersTable = pgTable("users", {
   fullName: varchar("full_name", { length: 80 }).notNull(),
 
   email: varchar("email", { length: 255 }).notNull().unique(),
-  emailVerified: boolean("email_verified").default(false),
 
-  profileImageUrl: text("profile_image_url"),
+  solt: text("solt"),
+
+  password: varchar("password", {length: 88}),
 
   createdAt: timestamp("created_at").defaultNow(),
   updatedAt: timestamp("updated_at").$onUpdate(() => new Date()),
